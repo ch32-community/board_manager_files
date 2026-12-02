@@ -219,12 +219,12 @@
         {
           "name": "CH32 Community Core",
           "architecture": "ch32v",
-          "version": "1.4.261201",
+          "version": "1.4.261202",
           "category": "Contributed",
-          "archiveFileName": "ch32-community-arduino-core-1.4.261201.zip",
-          "url": "https://github.com/ch32-community/arduino_core_ch32/releases/download/1.4.261201/ch32-community-arduino-core-1.4.261201.zip",
-          "checksum": "SHA-256:b956e3162dc93cd3365e8d81d0674f59ee5621e8b1d8dbcd52c7ab962b6ff18f",
-          "size": "5199396",
+          "archiveFileName": "ch32-community-arduino-core-1.4.261202.zip",
+          "url": "https://github.com/ch32-community/arduino_core_ch32/releases/download/1.4.261202/ch32-community-arduino-core-1.4.261202.zip",
+          "checksum": "SHA-256:6f24c14f78796fe65f887b5d3e7ce16e5873b0660529663dbe775dee2e73c8f4",
+          "size": "5202034",
           "boards": [
             {"name": "Adafruit CH32V4x7 Metro Board"},
             {"name": "CH32X035 EVT Board" },

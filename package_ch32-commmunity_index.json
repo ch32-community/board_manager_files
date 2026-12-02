@@ -215,6 +215,53 @@
               "version": "1.0.1-base-3a57aed-1"
             }
           ]
+        },
+        {
+          "name": "CH32 Community Core",
+          "architecture": "ch32v",
+          "version": "1.4.261202",
+          "category": "Contributed",
+          "archiveFileName": "ch32-community-arduino-core-1.4.261202.zip",
+          "url": "https://github.com/ch32-community/arduino_core_ch32/releases/download/1.4.261202/ch32-community-arduino-core-1.4.261202.zip",
+          "checksum": "SHA-256:6f24c14f78796fe65f887b5d3e7ce16e5873b0660529663dbe775dee2e73c8f4",
+          "size": "5202034",
+          "boards": [
+            {"name": "Adafruit CH32V4x7 Metro Board"},
+            {"name": "CH32X035 EVT Board" },
+            {"name": "CH32V30x EVT Board" },
+            {"name": "CH32V20x EVT Board" },
+            {"name": "CH32V10x EVT Board" },
+            {"name": "CH32V00x EVT Board" },
+            {"name": "CH32VM00x EVT Board"},
+            {"name": "CH32L10x EVT Board" }
+          ],
+          "toolsDependencies": [
+            {
+              "packager": "ch32-community",
+              "name": "riscv-gcc",
+              "version": "15.0.0"
+            },
+            {
+              "packager": "ch32-community",
+              "name": "openocd",
+              "version": "2.12"
+            },
+            { 
+              "packager": "ch32-community", 
+              "name": "wchisp", 
+              "version": "0.2.3"
+            },
+            {
+              "packager": "ch32-community",
+              "name": "beforeinstall",
+              "version": "1.0.0"
+            },
+            {
+              "packager": "ch32-community",
+              "name": "pqt-python3",
+              "version": "1.0.1-base-3a57aed-1"
+            }
+          ]
         }
       ],
       "tools": [
