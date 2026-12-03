@@ -401,13 +401,19 @@
               "archiveFileName": "wch_openocd_linux-1.0.0.tar.gz",
               "checksum": "SHA-256:10FA9CF5006C3495AEDCAFD1C3903FA8D75D513536432E1D61B59124442EB4C3",
               "size": "2097609"
-            },
+            }
+          ]
+        },
+        {
+          "name": "openocd-wch",
+          "version": "2.12.0",
+          "systems": [
             {
-              "host": "x86_64-apple-darwin",
-              "url": "https://codeload.github.com/ch32-community/wch_openocd_macos/tar.gz/refs/tags/1.0.0",
-              "archiveFileName": "wch_openocd_macos-1.0.0.tar.gz",
-              "checksum": "SHA-256:100DC6A75E302D5E3FF7548FE64351AA545353982BA22C19D43555F3A748BE0E",
-              "size": "1995618"
+              "host": "arm64-apple-darwin",
+              "url": "https://github.com/medtty/board_manager_files/releases/download/openocd-wch-2.12.0/openocd-wch-2.12.0-macos-arm64.tar.gz",
+              "archiveFileName": "openocd-wch-2.12.0-macos-arm64.tar.gz",
+              "checksum": "SHA-256:8B6848D0FE5BFEC28045328B15752333FC6EDB76558032AD24B91999F5B41EB5",
+              "size": "3331641"
             }
           ]
         },
