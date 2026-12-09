@@ -27,22 +27,22 @@
           ],
           "toolsDependencies": [
             {
-              "packager": "ch32-community",
+              "packager": "ch32-community-beta",
               "name": "riscv-gcc",
               "version": "8.2.0"
             },
             {
-              "packager": "ch32-community",
+              "packager": "ch32-community-beta",
               "name": "openocd",
               "version": "2.12"
             },
             { 
-              "packager": "ch32-community", 
+              "packager": "ch32-community-beta", 
               "name": "wchisp", 
               "version": "0.2.3"
             },
             {
-              "packager": "ch32-community",
+              "packager": "ch32-community-beta",
               "name": "beforeinstall",
               "version": "1.0.0"
             }
@@ -67,22 +67,22 @@
           ],
           "toolsDependencies": [
             {
-              "packager": "ch32-community",
+              "packager": "ch32-community-beta",
               "name": "riscv-gcc",
               "version": "8.2.0"
             },
             {
-              "packager": "ch32-community",
+              "packager": "ch32-community-beta",
               "name": "openocd",
               "version": "2.12"
             },
             { 
-              "packager": "ch32-community", 
+              "packager": "ch32-community-beta", 
               "name": "wchisp", 
               "version": "0.2.3"
             },
             {
-              "packager": "ch32-community",
+              "packager": "ch32-community-beta",
               "name": "beforeinstall",
               "version": "1.0.0"
             }
@@ -108,22 +108,22 @@
           ],
           "toolsDependencies": [
             {
-              "packager": "ch32-community",
+              "packager": "ch32-community-beta",
               "name": "riscv-gcc",
               "version": "8.2.0"
             },
             {
-              "packager": "ch32-community",
+              "packager": "ch32-community-beta",
               "name": "openocd",
               "version": "2.12"
             },
             { 
-              "packager": "ch32-community", 
+              "packager": "ch32-community-beta", 
               "name": "wchisp", 
               "version": "0.2.3"
             },
             {
-              "packager": "ch32-community",
+              "packager": "ch32-community-beta",
               "name": "beforeinstall",
               "version": "1.0.0"
             }
@@ -149,22 +149,22 @@
           ],
           "toolsDependencies": [
             {
-              "packager": "ch32-community",
+              "packager": "ch32-community-beta",
               "name": "riscv-gcc",
               "version": "8.2.0"
             },
             {
-              "packager": "ch32-community",
+              "packager": "ch32-community-beta",
               "name": "openocd",
               "version": "2.12"
             },
             { 
-              "packager": "ch32-community", 
+              "packager": "ch32-community-beta", 
               "name": "wchisp", 
               "version": "0.2.3"
             },
             {
-              "packager": "ch32-community",
+              "packager": "ch32-community-beta",
               "name": "beforeinstall",
               "version": "1.0.0"
             }
@@ -190,27 +190,27 @@
           ],
           "toolsDependencies": [
             {
-              "packager": "ch32-community",
+              "packager": "ch32-community-beta",
               "name": "riscv-gcc",
               "version": "15.0.0"
             },
             {
-              "packager": "ch32-community",
+              "packager": "ch32-community-beta",
               "name": "openocd",
               "version": "2.12"
             },
             { 
-              "packager": "ch32-community", 
+              "packager": "ch32-community-beta", 
               "name": "wchisp", 
               "version": "0.2.3"
             },
             {
-              "packager": "ch32-community",
+              "packager": "ch32-community-beta",
               "name": "beforeinstall",
               "version": "1.0.0"
             },
             {
-              "packager": "ch32-community",
+              "packager": "ch32-community-beta",
               "name": "pqt-python3",
               "version": "1.0.1-base-3a57aed-1"
             }
@@ -237,27 +237,27 @@
           ],
           "toolsDependencies": [
             {
-              "packager": "ch32-community",
+              "packager": "ch32-community-beta",
               "name": "riscv-gcc",
               "version": "15.0.0"
             },
             {
-              "packager": "ch32-community",
+              "packager": "ch32-community-beta",
               "name": "openocd",
               "version": "2.12"
             },
             { 
-              "packager": "ch32-community", 
+              "packager": "ch32-community-beta", 
               "name": "wchisp", 
               "version": "0.2.3"
             },
             {
-              "packager": "ch32-community",
+              "packager": "ch32-community-beta",
               "name": "beforeinstall",
               "version": "1.0.0"
             },
             {
-              "packager": "ch32-community",
+              "packager": "ch32-community-beta",
               "name": "pqt-python3",
               "version": "1.0.1-base-3a57aed-1"
             }
