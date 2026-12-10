@@ -404,10 +404,10 @@
             },
             {
               "host": "x86_64-apple-darwin",
-              "url": "https://codeload.github.com/ch32-community/wch_openocd_macos/tar.gz/refs/tags/1.0.2",
-              "archiveFileName": "wch_openocd_macos-1.0.2.tar.gz",
-              "checksum": "SHA-256:9AA0AF6DA6161AA9126BA420692CC7CB378F0A1D7D5391EF04CE2BC276E58A73",
-              "size": "3322579"
+              "url": "https://codeload.github.com/ch32-community/wch_openocd_macos/tar.gz/refs/tags/1.0.1",
+              "archiveFileName": "wch_openocd_macos-1.0.1.tar.gz",
+              "checksum": "SHA-256:C1DD63CE685B114A44EDB7D2EDF7761186BBEC3506E8B0BF6CCE1572CF6F8474",
+              "size": "3241561"
             }
           ]
         },
