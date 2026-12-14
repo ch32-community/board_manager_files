@@ -19,11 +19,21 @@
           "checksum": "SHA-256:5fe8d264e9e270070f9629745174b897906e71b1ec03510024498404f67946f3",
           "size": "2018011",
           "boards": [
-            {"name": "CH32X035 EVT Board"},
-            {"name": "CH32V30x EVT Board"},
-            {"name": "CH32V20x EVT Board"},
-            {"name": "CH32V10x EVT Board"},
-            {"name": "CH32V00x EVT Board"}
+            {
+              "name": "CH32X035 EVT Board"
+            },
+            {
+              "name": "CH32V30x EVT Board"
+            },
+            {
+              "name": "CH32V20x EVT Board"
+            },
+            {
+              "name": "CH32V10x EVT Board"
+            },
+            {
+              "name": "CH32V00x EVT Board"
+            }
           ],
           "toolsDependencies": [
             {
@@ -36,9 +46,9 @@
               "name": "openocd",
               "version": "2.12"
             },
-            { 
-              "packager": "ch32-community-beta", 
-              "name": "wchisp", 
+            {
+              "packager": "ch32-community-beta",
+              "name": "wchisp",
               "version": "0.2.3"
             },
             {
@@ -58,12 +68,24 @@
           "checksum": "SHA-256:ad31db0298d6b02ad09806c3d1ba0997d6a803c3e3dc04ea1d55b94ac1afa542",
           "size": "2040588",
           "boards": [
-            {"name": "CH32X035 EVT Board" },
-            {"name": "CH32V30x EVT Board" },
-            {"name": "CH32V20x EVT Board" },
-            {"name": "CH32V10x EVT Board" },
-            {"name": "CH32V00x EVT Board" },
-            {"name": "CH32VM00x EVT Board"}
+            {
+              "name": "CH32X035 EVT Board"
+            },
+            {
+              "name": "CH32V30x EVT Board"
+            },
+            {
+              "name": "CH32V20x EVT Board"
+            },
+            {
+              "name": "CH32V10x EVT Board"
+            },
+            {
+              "name": "CH32V00x EVT Board"
+            },
+            {
+              "name": "CH32VM00x EVT Board"
+            }
           ],
           "toolsDependencies": [
             {
@@ -76,9 +98,9 @@
               "name": "openocd",
               "version": "2.12"
             },
-            { 
-              "packager": "ch32-community-beta", 
-              "name": "wchisp", 
+            {
+              "packager": "ch32-community-beta",
+              "name": "wchisp",
               "version": "0.2.3"
             },
             {
@@ -98,13 +120,27 @@
           "checksum": "SHA-256:ee1148d2c6d5985306c7a3fe8be89a2926d11195bed1dbbff17fddc05e095687",
           "size": "2118465",
           "boards": [
-            {"name": "CH32X035 EVT Board" },
-            {"name": "CH32V30x EVT Board" },
-            {"name": "CH32V20x EVT Board" },
-            {"name": "CH32V10x EVT Board" },
-            {"name": "CH32V00x EVT Board" },
-            {"name": "CH32VM00x EVT Board"},
-            {"name": "CH32L10x EVT Board" }
+            {
+              "name": "CH32X035 EVT Board"
+            },
+            {
+              "name": "CH32V30x EVT Board"
+            },
+            {
+              "name": "CH32V20x EVT Board"
+            },
+            {
+              "name": "CH32V10x EVT Board"
+            },
+            {
+              "name": "CH32V00x EVT Board"
+            },
+            {
+              "name": "CH32VM00x EVT Board"
+            },
+            {
+              "name": "CH32L10x EVT Board"
+            }
           ],
           "toolsDependencies": [
             {
@@ -117,9 +153,9 @@
               "name": "openocd",
               "version": "2.12"
             },
-            { 
-              "packager": "ch32-community-beta", 
-              "name": "wchisp", 
+            {
+              "packager": "ch32-community-beta",
+              "name": "wchisp",
               "version": "0.2.3"
             },
             {
@@ -139,13 +175,27 @@
           "checksum": "SHA-256:5833503bd10af0f8e905faab5e874b180ebe24751c53f7a34ded99291bc9c98e",
           "size": "2315905",
           "boards": [
-            {"name": "CH32X035 EVT Board" },
-            {"name": "CH32V30x EVT Board" },
-            {"name": "CH32V20x EVT Board" },
-            {"name": "CH32V10x EVT Board" },
-            {"name": "CH32V00x EVT Board" },
-            {"name": "CH32VM00x EVT Board"},
-            {"name": "CH32L10x EVT Board" }
+            {
+              "name": "CH32X035 EVT Board"
+            },
+            {
+              "name": "CH32V30x EVT Board"
+            },
+            {
+              "name": "CH32V20x EVT Board"
+            },
+            {
+              "name": "CH32V10x EVT Board"
+            },
+            {
+              "name": "CH32V00x EVT Board"
+            },
+            {
+              "name": "CH32VM00x EVT Board"
+            },
+            {
+              "name": "CH32L10x EVT Board"
+            }
           ],
           "toolsDependencies": [
             {
@@ -158,9 +208,9 @@
               "name": "openocd",
               "version": "2.12"
             },
-            { 
-              "packager": "ch32-community-beta", 
-              "name": "wchisp", 
+            {
+              "packager": "ch32-community-beta",
+              "name": "wchisp",
               "version": "0.2.3"
             },
             {
@@ -180,13 +230,27 @@
           "checksum": "SHA-256:636671589f9a40b86d730cebab05ba89b331dfcb35e0fb86f923f994d43431e3",
           "size": "2559078",
           "boards": [
-            {"name": "CH32X035 EVT Board" },
-            {"name": "CH32V30x EVT Board" },
-            {"name": "CH32V20x EVT Board" },
-            {"name": "CH32V10x EVT Board" },
-            {"name": "CH32V00x EVT Board" },
-            {"name": "CH32VM00x EVT Board"},
-            {"name": "CH32L10x EVT Board" }
+            {
+              "name": "CH32X035 EVT Board"
+            },
+            {
+              "name": "CH32V30x EVT Board"
+            },
+            {
+              "name": "CH32V20x EVT Board"
+            },
+            {
+              "name": "CH32V10x EVT Board"
+            },
+            {
+              "name": "CH32V00x EVT Board"
+            },
+            {
+              "name": "CH32VM00x EVT Board"
+            },
+            {
+              "name": "CH32L10x EVT Board"
+            }
           ],
           "toolsDependencies": [
             {
@@ -199,9 +263,9 @@
               "name": "openocd",
               "version": "2.12"
             },
-            { 
-              "packager": "ch32-community-beta", 
-              "name": "wchisp", 
+            {
+              "packager": "ch32-community-beta",
+              "name": "wchisp",
               "version": "0.2.3"
             },
             {
@@ -226,14 +290,30 @@
           "checksum": "SHA-256:6f24c14f78796fe65f887b5d3e7ce16e5873b0660529663dbe775dee2e73c8f4",
           "size": "5202034",
           "boards": [
-            {"name": "Adafruit CH32V4x7 Metro Board"},
-            {"name": "CH32X035 EVT Board" },
-            {"name": "CH32V30x EVT Board" },
-            {"name": "CH32V20x EVT Board" },
-            {"name": "CH32V10x EVT Board" },
-            {"name": "CH32V00x EVT Board" },
-            {"name": "CH32VM00x EVT Board"},
-            {"name": "CH32L10x EVT Board" }
+            {
+              "name": "Adafruit CH32V4x7 Metro Board"
+            },
+            {
+              "name": "CH32X035 EVT Board"
+            },
+            {
+              "name": "CH32V30x EVT Board"
+            },
+            {
+              "name": "CH32V20x EVT Board"
+            },
+            {
+              "name": "CH32V10x EVT Board"
+            },
+            {
+              "name": "CH32V00x EVT Board"
+            },
+            {
+              "name": "CH32VM00x EVT Board"
+            },
+            {
+              "name": "CH32L10x EVT Board"
+            }
           ],
           "toolsDependencies": [
             {
@@ -246,9 +326,78 @@
               "name": "openocd",
               "version": "2.12"
             },
-            { 
-              "packager": "ch32-community-beta", 
-              "name": "wchisp", 
+            {
+              "packager": "ch32-community-beta",
+              "name": "wchisp",
+              "version": "0.2.3"
+            },
+            {
+              "packager": "ch32-community-beta",
+              "name": "beforeinstall",
+              "version": "1.0.0"
+            },
+            {
+              "packager": "ch32-community-beta",
+              "name": "pqt-python3",
+              "version": "1.0.1-base-3a57aed-1"
+            }
+          ]
+        },
+        {
+          "name": "CH32 Community Core (BETA)",
+          "architecture": "ch32v",
+          "version": "261214-dev-build.PR.189",
+          "category": "Contributed",
+          "help": {
+            "online": "https://github.com/ch32-community"
+          },
+          "url": "https://github.com/ch32-community/arduino_core_ch32/releases/download/dev-builds/ch32-community-arduino-core-261214-dev-build.PR.189.zip",
+          "archiveFileName": "ch32-community-arduino-core-261214-dev-build.PR.189.zip",
+          "checksum": "SHA-256:9804d4c19e2d562c831fae7274f2e1fe50c7bd0b4bfe59976583d77c96427012",
+          "size": "5284014",
+          "boards": [
+            {
+              "name": "CH32V003"
+            },
+            {
+              "name": "CH32V00x/M00x"
+            },
+            {
+              "name": "CH32X035/X033"
+            },
+            {
+              "name": "CH32V10x"
+            },
+            {
+              "name": "CH32V20x"
+            },
+            {
+              "name": "CH32V30x"
+            },
+            {
+              "name": "CH32L10x"
+            },
+            {
+              "name": "CH32V4x7"
+            },
+            {
+              "name": "Adafruit Jaywalk"
+            }
+          ],
+          "toolsDependencies": [
+            {
+              "packager": "ch32-community-beta",
+              "name": "riscv-gcc",
+              "version": "15.0.0"
+            },
+            {
+              "packager": "ch32-community-beta",
+              "name": "openocd",
+              "version": "2.12"
+            },
+            {
+              "packager": "ch32-community-beta",
+              "name": "wchisp",
               "version": "0.2.3"
             },
             {
@@ -330,8 +479,7 @@
         {
           "name": "riscv-gcc",
           "version": "8.2.0",
-          "systems":
-          [
+          "systems": [
             {
               "host": "i686-mingw32",
               "url": "https://codeload.github.com/ch32-community/wch_gcc_windows/zip/refs/tags/8.2.0",
@@ -358,8 +506,7 @@
         {
           "name": "riscv-gcc",
           "version": "15.0.0",
-          "systems":
-          [
+          "systems": [
             {
               "host": "i686-mingw32",
               "url": "https://github.com/ch32-community/wch_gcc_windows/releases/download/15.0.0/wch_riscv_gcc15_i686-mingw32.zip",
@@ -386,8 +533,7 @@
         {
           "name": "openocd",
           "version": "2.12",
-          "systems":
-          [
+          "systems": [
             {
               "host": "i686-mingw32",
               "url": "https://codeload.github.com/ch32-community/openocd_wch/zip/refs/tags/2.12",
@@ -414,8 +560,7 @@
         {
           "name": "wchisp",
           "version": "0.2.3",
-          "systems":
-          [
+          "systems": [
             {
               "host": "i686-mingw32",
               "url": "https://github.com/ch32-rs/wchisp/releases/download/v0.2.3/wchisp-v0.2.3-win-x64.zip",
@@ -456,8 +601,7 @@
         {
           "name": "beforeinstall",
           "version": "1.0.0",
-          "systems":
-          [
+          "systems": [
             {
               "host": "x86_64-linux-gnu",
               "url": "https://codeload.github.com/ch32-community/wch_beforeinstall_linux/tar.gz/refs/tags/1.0.0",
