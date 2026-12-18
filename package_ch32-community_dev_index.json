@@ -12,75 +12,6 @@
         {
           "name": "CH32 Community Core (BETA)",
           "architecture": "ch32v",
-          "version": "261216-dev-build.PR.218",
-          "category": "Contributed",
-          "help": {
-            "online": "https://github.com/ch32-community"
-          },
-          "url": "https://github.com/ch32-community/arduino_core_ch32/releases/download/dev-builds/ch32-community-arduino-core-261216-dev-build.PR.218.zip",
-          "archiveFileName": "ch32-community-arduino-core-261216-dev-build.PR.218.zip",
-          "checksum": "SHA-256:b119de4a996a4863a4f87a78ba81e02363726eda2af55330dd2b530dfdea3f63",
-          "size": "5285489",
-          "boards": [
-            {
-              "name": "CH32V003"
-            },
-            {
-              "name": "CH32V00x/M00x"
-            },
-            {
-              "name": "CH32X035/X033"
-            },
-            {
-              "name": "CH32V10x"
-            },
-            {
-              "name": "CH32V20x"
-            },
-            {
-              "name": "CH32V30x"
-            },
-            {
-              "name": "CH32L10x"
-            },
-            {
-              "name": "CH32V4x7"
-            },
-            {
-              "name": "Adafruit Jaywalk"
-            }
-          ],
-          "toolsDependencies": [
-            {
-              "packager": "ch32-community-beta",
-              "name": "riscv-gcc",
-              "version": "15.0.0"
-            },
-            {
-              "packager": "ch32-community-beta",
-              "name": "openocd",
-              "version": "2.12"
-            },
-            {
-              "packager": "ch32-community-beta",
-              "name": "wchisp",
-              "version": "0.2.3"
-            },
-            {
-              "packager": "ch32-community-beta",
-              "name": "beforeinstall",
-              "version": "1.0.0"
-            },
-            {
-              "packager": "ch32-community-beta",
-              "name": "pqt-python3",
-              "version": "1.0.1-base-3a57aed-1"
-            }
-          ]
-        },
-        {
-          "name": "CH32 Community Core (BETA)",
-          "architecture": "ch32v",
           "version": "261216-dev-build.PR.205",
           "category": "Contributed",
           "help": {
@@ -642,6 +573,75 @@
           "archiveFileName": "ch32-community-arduino-core-261218-dev-build.PR.233.zip",
           "checksum": "SHA-256:e81ac3bcf9f9976f525a21e2e98813e362db1b2d26ebc6f7aaf9fe8f7df25f11",
           "size": "5293453",
+          "boards": [
+            {
+              "name": "CH32V003"
+            },
+            {
+              "name": "CH32V00x/M00x"
+            },
+            {
+              "name": "CH32X035/X033"
+            },
+            {
+              "name": "CH32V10x"
+            },
+            {
+              "name": "CH32V20x"
+            },
+            {
+              "name": "CH32V30x"
+            },
+            {
+              "name": "CH32L10x"
+            },
+            {
+              "name": "CH32V4x7"
+            },
+            {
+              "name": "Adafruit Jaywalk"
+            }
+          ],
+          "toolsDependencies": [
+            {
+              "packager": "ch32-community-beta",
+              "name": "riscv-gcc",
+              "version": "15.0.0"
+            },
+            {
+              "packager": "ch32-community-beta",
+              "name": "openocd",
+              "version": "2.12"
+            },
+            {
+              "packager": "ch32-community-beta",
+              "name": "wchisp",
+              "version": "0.2.3"
+            },
+            {
+              "packager": "ch32-community-beta",
+              "name": "beforeinstall",
+              "version": "1.0.0"
+            },
+            {
+              "packager": "ch32-community-beta",
+              "name": "pqt-python3",
+              "version": "1.0.1-base-3a57aed-1"
+            }
+          ]
+        },
+        {
+          "name": "CH32 Community Core (BETA)",
+          "architecture": "ch32v",
+          "version": "261218-dev-build.PR.238",
+          "category": "Contributed",
+          "help": {
+            "online": "https://github.com/ch32-community"
+          },
+          "url": "https://github.com/ch32-community/arduino_core_ch32/releases/download/dev-builds/ch32-community-arduino-core-261218-dev-build.PR.238.zip",
+          "archiveFileName": "ch32-community-arduino-core-261218-dev-build.PR.238.zip",
+          "checksum": "SHA-256:7906fd76f65612a1478481d067afcd42e712b75aabf54840cf6b1cae54cb371a",
+          "size": "5295257",
           "boards": [
             {
               "name": "CH32V003"
